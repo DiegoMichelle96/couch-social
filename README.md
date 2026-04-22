@@ -1,1 +1,3 @@
-# couch-social
+# Couchsurfing Frontend Exercise
+
+Work in progress.
